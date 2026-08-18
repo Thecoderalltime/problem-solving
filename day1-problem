@@ -40,3 +40,26 @@ console.log(nextMaxNumber)
 console.log(nextMinNumber)
 console.log(maxNumber)
 console.log(minNumber)
+
+
+
+
+
+//finding the same number using for loop and push method 
+let array = [4, 2, 7, 2, 9, 4, 7, 1];
+
+
+let duplicate = []
+
+
+for (let i = 0; i < array.length; i++) {
+
+    for (let j = i + 1; j < array.length; j++) {
+        if (array[i] === array[j]) {
+            duplicate.push(array[i])
+        }
+
+    }
+}
+
+console.log(duplicate)
