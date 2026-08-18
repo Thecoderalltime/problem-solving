@@ -1,0 +1,42 @@
+// Problem: Find Maximum, Second Maximum, Minimum & Second Minimum in an Array
+// Description
+// Write a JavaScript program that finds the following values from a given array of numbers:
+
+// Maximum number
+// Second maximum number
+// Minimum number
+// Second minimum number
+
+
+let array = [3, 2, 4, 6, 7, 8, 3, 12, 35]
+
+let maxNumber = 0;
+let nextMaxNumber = 0;
+let minNumber = Infinity;
+let nextMinNumber = 0
+
+for (const value of array) {
+    if (value > maxNumber) {
+        nextMaxNumber = maxNumber
+
+        maxNumber = value
+    }
+    if (value < nextMaxNumber && value !== maxNumber) {
+        nextMaxNumber = value
+
+
+    }
+
+
+    if (value < minNumber) {
+        nextMinNumber = minNumber
+        minNumber = value
+    }
+    if (value < nextMinNumber && value !== minNumber) {
+        nextMinNumber = value
+    }
+}
+console.log(nextMaxNumber)
+console.log(nextMinNumber)
+console.log(maxNumber)
+console.log(minNumber)
